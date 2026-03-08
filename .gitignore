@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Models (large files)
+models/*
+!models/.gitkeep
+
+# Videos and processed data (ignore everything in video directory)
+video/*
+!video/.gitkeep
+
+# Audio files
+*.wav
+*.mp3
+
+# PyTorch files
+*.pt
+*.pth
+
+# Transcription files
+*.json
+*.txt
+
+# Notebooks
+*.ipynb
+
+# Dependencies
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# results
+transcription.json
+transcription.txt
+video_summary1.txt
