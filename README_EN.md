@@ -84,6 +84,10 @@ After processing is complete, result files will be saved in the following locati
 - Labeled file: `video/output_data_with_labels.pt`
 - Description files: `video/descriptions_chunk*.json`
 
+### 3.result
+
+![1772976116429](image/README_EN/1772976116429.png)
+
 ## Core Functional Modules
 
 ### 1. Audio Transcription Module (`src/video_transcriber/`)

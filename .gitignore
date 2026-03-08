@@ -14,28 +14,43 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Models (large files)
+# Models (large files) - keep directory structure but ignore files
 models/*
 !models/.gitkeep
 
-# Videos and processed data (ignore everything in video directory)
+# Videos and processed data - keep directory structure but ignore files
 video/*
 !video/.gitkeep
+video/clips/*
+!video/clips/.gitkeep
 
-# Audio files
+# Audio files - all audio formats
 *.wav
 *.mp3
+*.aac
+*.flac
+*.ogg
+*.m4a
+*.wma
+*.aiff
+*.au
+*.voc
+*.raw
+
+# Video files
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
+*.webm
+*.m4v
+*.3gp
 
 # PyTorch files
 *.pt
 *.pth
-
-# Transcription files
-*.json
-*.txt
-
-# Notebooks
-*.ipynb
 
 # Dependencies
 *.egg-info/

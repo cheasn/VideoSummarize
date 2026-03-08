@@ -87,6 +87,10 @@ pip install -r requirements.txt
 - 带标签文件: `video/output_data_with_labels.pt`
 - 描述文件: `video/descriptions_chunk*.json`
 
+### ４.结果
+
+![Result](.\assets\Result.png)
+
 ## 核心功能模块
 
 ### 1. 音频转录模块 (`src/video_transcriber/`)
