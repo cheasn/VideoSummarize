@@ -89,7 +89,7 @@ pip install -r requirements.txt
 
 ### ４.结果
 
-![Result](.\assets\Result.png)
+![Result](./assets/Result.png)
 
 ## 核心功能模块
 
